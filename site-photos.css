@@ -1,14 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Pinyon+Script&display=swap');
 
 /* Tipografia editorial simples, com frases visualmente uniformes. */
 :root { --serif: 'Newsreader', Georgia, serif; --sans: 'DM Sans', sans-serif; --paper: #f7f4ed; --ink: #343831; --muted: #74796f; --olive: #526052; --red: #8a7663; --line: #d6d2c7; }
 body { background: #e9e5dc; }
 .intro-aside { display: grid; place-items: center; min-height: 310px; }
 .intro-aside p { display: none; }
-.intro-aside .stamp { position: relative; display: grid; place-items: center; width: clamp(210px, 25vw, 330px); height: auto; aspect-ratio: 1; border: 1px solid #aeb4a6; border-radius: 50%; }
-.intro-aside .stamp::before { content: ''; position: absolute; inset: 10px; border: 1px solid #d1d4ca; border-radius: inherit; }
-.intro-aside .stamp strong { position: relative; font-family: var(--serif); font-size: clamp(68px, 8.5vw, 112px); line-height: 1; letter-spacing: -.07em; font-weight: 400; color: #526052; }
-.intro-aside .stamp strong span { font: inherit; color: #8a7663; }
+.intro-aside .stamp { position: relative; display: grid; place-items: center; width: clamp(230px, 27vw, 360px); height: auto; aspect-ratio: 1; border: 1px solid #aeb4a6; border-radius: 50%; }
+.intro-aside .stamp::before { content: ''; position: absolute; inset: 11px; border: 1px solid #d1d4ca; border-radius: inherit; }
+.monogram-art { position: relative; z-index: 1; display: block; width: 88%; height: auto; overflow: visible; }
+.monogram-letter { font-family: 'Pinyon Script', cursive; font-size: 176px; font-weight: 400; fill: #526052; }
+.monogram-e { fill: #526052; }
+.monogram-v { fill: #526052; }
+.monogram-thread { fill: none; stroke: #8a7663; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
+.monogram-thread-back { opacity: .64; }
+.monogram-thread-front { opacity: .82; }
 .page-copy:empty, .hand-note:empty { display: none; }
 
 .page-left { background-color: #faf8f2; }
