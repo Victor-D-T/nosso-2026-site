@@ -1,7 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
 
 /* Tipografia editorial simples, com frases visualmente uniformes. */
-:root { --serif: 'Newsreader', Georgia, serif; --sans: 'DM Sans', sans-serif; }
+:root { --serif: 'Newsreader', Georgia, serif; --sans: 'DM Sans', sans-serif; --paper: #f7f4ed; --ink: #343831; --muted: #74796f; --olive: #526052; --red: #8a7663; --line: #d6d2c7; }
+body { background: #e9e5dc; }
+.page-left { background-color: #faf8f2; }
+.page-right { background-color: #e9e9df; }
+.intro-aside p, .hand-note, .photo-caption { color: #756b5b; }
 .intro h1, .section-heading h2, .page-title, .closing h2 { letter-spacing: -.025em; }
 .intro-copy, .section-heading > p, .page-copy { font-family: var(--sans); font-weight: 400; line-height: 1.8; }
 .intro-aside p, .hand-note, .photo-caption, .audio-label strong { font-family: var(--serif); font-style: normal; }
@@ -20,20 +24,20 @@
   font-weight: inherit;
 }
 /* A aquarela se funde ao fundo do encerramento, como parte da própria página. */
-.closing { position: relative; isolation: isolate; overflow: hidden; min-height: 620px; display: flex; align-items: center; text-align: left; padding: 90px 6% 45px; color: #303b30; background: #f2eee4; }
+.closing { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(680px, 54vw, 900px); display: flex; align-items: center; text-align: left; padding: 90px 6% 45px; color: #343831; background: #f7f4ed; }
 .closing-copy { position: relative; z-index: 2; width: min(48%, 600px); }
 .closing .eyebrow { line-height: 1.6; color: #596b54; }
 .closing-star { color: #708268; }
 .closing-bottom { border-color: #9da894; }
 .closing h2 { font-size: clamp(52px, 6.4vw, 96px); margin: 26px 0 48px; }
 .closing-art { position: absolute; z-index: -1; inset: 0; margin: 0; }
-.closing-art img { position: absolute; right: 0; top: 50%; width: min(78%, 1050px); height: auto; max-height: 100%; object-fit: contain; transform: translateY(-50%); display: block; mix-blend-mode: multiply; -webkit-mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 43%, transparent 100%); mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 43%, transparent 100%); }
-.closing-art::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, #f2eee4 0%, #f2eee4eb 20%, #f2eee480 36%, transparent 60%); }
+.closing-art img { position: absolute; right: 0; top: 50%; width: min(90%, 1420px); height: auto; max-height: 100%; object-fit: contain; transform: translateY(-50%); display: block; mix-blend-mode: multiply; -webkit-mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 43%, transparent 100%); mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 43%, transparent 100%); }
+.closing-art::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, #f7f4ed 0%, #f7f4edeb 20%, #f7f4ed80 36%, transparent 60%); }
 .closing-art figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 700px) {
-  .closing { min-height: 650px; padding: 65px 7% 36px; align-items: flex-start; }
+  .closing { min-height: 720px; padding: 65px 7% 36px; align-items: flex-start; }
   .closing-copy { width: 100%; }
   .closing h2 { margin: 24px 0 38px; font-size: clamp(52px, 12vw, 78px); }
-  .closing-art img { top: auto; bottom: 0; right: 0; width: 100%; max-height: 58%; transform: none; object-position: center bottom; -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 55%, #000 42%, transparent 100%); mask-image: radial-gradient(ellipse 75% 70% at 50% 55%, #000 42%, transparent 100%); }
-  .closing-art::after { background: linear-gradient(180deg, #f2eee4 0%, #f2eee4f0 30%, #f2eee470 53%, transparent 75%); }
+  .closing-art img { top: auto; bottom: 0; right: 0; width: 100%; max-height: 65%; transform: none; object-position: center bottom; -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 55%, #000 42%, transparent 100%); mask-image: radial-gradient(ellipse 75% 70% at 50% 55%, #000 42%, transparent 100%); }
+  .closing-art::after { background: linear-gradient(180deg, #f7f4ed 0%, #f7f4edf0 30%, #f7f4ed70 53%, transparent 75%); }
 }
