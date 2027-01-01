@@ -23,6 +23,14 @@ body { background: #e9e5dc; }
   font-size: inherit;
   font-weight: inherit;
 }
+/* Fotografias próximas compartilham a página, com molduras individuais. */
+.photo-gallery { width: min(100%, 400px); }
+.photo-gallery-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; align-items: center; }
+.photo-gallery-group .polaroid { width: 100%; padding: 8px 8px 10px; transform: rotate(-3deg); }
+.photo-gallery-group .polaroid:nth-child(even) { transform: rotate(3deg); }
+.photo-gallery-group .photo-frame { height: auto; aspect-ratio: 3 / 4; }
+.photo-gallery-group .photo-caption { margin-top: 7px; font-size: 12px; line-height: 1.15; }
+@media (max-width: 700px) { .photo-gallery-group { gap: 15px 12px; } .photo-gallery-group .photo-caption { font-size: 11px; } .page-right:has(.photo-gallery-group) { padding-top: 50px; padding-bottom: 50px; } }
 /* A aquarela se funde ao fundo do encerramento, como parte da própria página. */
 .closing { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(680px, 54vw, 900px); display: flex; align-items: center; text-align: left; padding: 90px 6% 45px; color: #343831; background: #f7f4ed; }
 .closing-copy { position: relative; z-index: 2; width: min(48%, 600px); }

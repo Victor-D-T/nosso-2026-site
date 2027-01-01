@@ -16,6 +16,13 @@ window.ALBUM_PAGES = [
   { chapter: 'POR AÍ, JUNTOS', date: '17 MAR / 2026', title: 'Os abraços<br>que chegam <em>junto.</em>', text: 'Um encontro em família, daqueles que fazem a viagem ficar ainda mais especial.', note: 'todo mundo por perto', photo: 'assets/photos/14-encontro-em-familia.jpg', photoAlt: 'Victor, Emily e familiares sorrindo juntos em uma estação.', caption: 'Um encontro em família', audio: '', audioTitle: '' },
   { chapter: 'POR AÍ, JUNTOS', date: '21 MAR / 2026', title: 'Uma rua de filme<br>e a gente <em>por ali.</em>', text: 'Casas coloridas, ruas de pedra e uma cidade nova para descobrir sem pressa.', note: 'vamos por aqui', photo: 'assets/photos/15-rua-de-colmar.jpg', photoAlt: 'Victor e Emily em uma rua histórica com casas coloridas.', caption: 'Um passeio por Colmar', audio: '', audioTitle: '' },
   { chapter: 'O QUE SONHAMOS', date: '14 JUN / 2026', title: 'Uma noite<br>para contar <em>depois.</em>', text: 'Luzes acesas, um prédio bonito ao fundo e mais uma noite guardada só nossa.', note: 'noite boa de lembrar', photo: 'assets/photos/16-noite-no-teatro.jpg', photoAlt: 'Victor e Emily sorrindo à noite em frente a um teatro iluminado.', caption: 'Uma noite especial', audio: '', audioTitle: '' },
-  { chapter: 'O QUE SONHAMOS', date: '18 JUL / 2026', title: 'Mais uma história<br>na <em>estrada.</em>', text: 'Uma Kombi, uma pose espontânea e a alegria de transformar qualquer parada em memória.', note: 'partiu mais um capítulo', photo: 'assets/photos/17-emily-na-kombi.jpg', photoAlt: 'Emily posa no banco de uma Kombi antiga.', caption: 'Uma parada na estrada', audio: '', audioTitle: '' },
+  { chapter: 'O QUE SONHAMOS', date: '18 JUL / 2026', title: 'Mais uma história<br>na <em>estrada.</em>', text: 'Caminhoneira da minha vida', note: 'partiu mais um capítulo', photo: 'assets/photos/17-emily-na-kombi.jpg', photoAlt: 'Emily sorrindo no banco de um caminhão.', caption: 'Caminhoneira da minha vida', audio: '', audioTitle: '' },
   { chapter: 'O QUE SONHAMOS', date: '31 DEZ / 2026', title: 'Quando o ano muda,<br>fica o que é <em>nosso.</em>', text: 'Um beijo para fechar o ano e abrir espaço para tudo o que ainda vamos viver.', note: 'que venha o próximo capítulo', photo: 'assets/photos/18-beijo-no-rio.jpg', photoAlt: 'Victor e Emily se beijam à beira de um rio.', caption: 'Nosso último retrato de 2026', audio: '', audioTitle: '' }
 ];
+
+// Retratos do mesmo passeio compartilham a página, sem perder suas molduras.
+for (const [start, count] of [[9, 4], [7, 2]]) {
+  const group = window.ALBUM_PAGES.slice(start, start + count);
+  group[0].photos = group.map(({ photo, photoAlt, caption }) => ({ photo, photoAlt, caption }));
+  window.ALBUM_PAGES.splice(start, count, group[0]);
+}
