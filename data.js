@@ -13,7 +13,7 @@ window.ALBUM_PAGES = [
   { chapter: 'POR AÍ, JUNTOS', date: '21 MAR / 2026', title: 'Uma rua de filme<br>e a gente <em>por ali.</em>', text: '', note: '', photo: 'assets/photos/15-rua-de-colmar.jpg', photoAlt: 'Victor e Emily em uma rua histórica com casas coloridas.', caption: 'Um passeio por Colmar', audio: '', audioTitle: '' },
   { chapter: 'O QUE SONHAMOS', date: '14 JUN / 2026', title: 'Melhor noite de todos os tempos,<br>que se repete quando te vejo.', text: '', note: 'noite boa de lembrar', photo: 'assets/photos/16-noite-no-teatro.jpg', photoAlt: 'Victor e Emily sorrindo à noite em frente a um teatro iluminado.', caption: 'Uma noite especial', audio: '', audioTitle: '' },
   { chapter: 'O QUE SONHAMOS', date: '18 JUL / 2026', title: 'Caminhoneira da minha vida', text: '', note: 'partiu mais um capítulo', photo: 'assets/photos/17-emily-na-kombi.jpg', photoAlt: 'Emily sorrindo no banco de um caminhão.', photoPosition: 'center top', caption: 'Caminhoneira da minha vida', audio: '', audioTitle: '' },
-  { chapter: 'O QUE SONHAMOS', date: '31 DEZ / 2026', title: 'A melhor surpresa que já fiz!', text: '', note: 'que venha o próximo capítulo', photo: 'assets/photos/18-beijo-no-rio.jpg', photoAlt: 'Victor e Emily se beijam à beira de um rio.', caption: 'Nosso último retrato de 2026', audio: '', audioTitle: '' }
+  { chapter: 'O QUE SONHAMOS', date: '08 FEV / 2026', title: 'A melhor surpresa que já fiz!', text: '', note: 'que venha o próximo capítulo', photo: 'assets/photos/18-beijo-no-rio.jpg', photoAlt: 'Victor e Emily se beijam à beira de um rio.', caption: 'Nosso último retrato de 2026', audio: '', audioTitle: '' }
 ];
 
 // Retratos do mesmo passeio compartilham a página, sem perder suas molduras.
