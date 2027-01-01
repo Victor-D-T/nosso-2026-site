@@ -24,7 +24,7 @@
     const gallery = el('div', photos.length > 1 ? 'photo-gallery photo-gallery-group' : 'photo-gallery');
     photos.forEach(item => {
       const photo = el('div', 'photo-frame');
-      if (item.photo) { const image = document.createElement('img'); image.src = item.photo; image.alt = item.photoAlt || 'Fotografia do álbum'; image.addEventListener('error', () => { photo.replaceChildren(el('div', 'photo-placeholder', 'Não foi possível carregar esta foto.')); }); photo.append(image); }
+      if (item.photo) { const image = document.createElement('img'); image.src = item.photo; image.alt = item.photoAlt || 'Fotografia do álbum'; if (item.photoPosition) image.setAttribute('style', `object-position: ${item.photoPosition}`); image.addEventListener('error', () => { photo.replaceChildren(el('div', 'photo-placeholder', 'Não foi possível carregar esta foto.')); }); photo.append(image); }
       else { const placeholder = el('div', 'photo-placeholder'); placeholder.append(el('span', 'placeholder-mark', '✳'), el('strong', '', 'um lugar para a sua foto'), el('span', '', 'ADICIONE UMA LEMBRANÇA AQUI')); photo.append(placeholder); }
       const polaroid = el('div', 'polaroid'); polaroid.append(photo, el('div', 'photo-caption', item.caption || 'Uma lembrança para guardar'));
       gallery.append(polaroid);
