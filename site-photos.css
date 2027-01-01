@@ -4,13 +4,13 @@
 .closing .eyebrow { line-height: 1.6; }
 .closing h2 { font-size: clamp(52px, 6.4vw, 96px); margin: 26px 0 48px; }
 .closing-art { position: absolute; z-index: -1; inset: 0; margin: 0; }
-.closing-art img { width: 100%; height: 100%; display: block; object-fit: contain; object-position: right center; background: #ece9d9; }
+.closing-art img { position: absolute; right: 0; top: 50%; width: min(78%, 1050px); height: auto; max-height: 100%; object-fit: contain; transform: translateY(-50%); display: block; -webkit-mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 43%, transparent 100%); mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 43%, transparent 100%); }
 .closing-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #343e30 0%, #3d4939f5 24%, #3d4939c9 42%, #3d49392b 72%, #3d49390d 100%); }
 .closing-art figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 700px) {
   .closing { min-height: 650px; padding: 65px 7% 36px; align-items: flex-start; }
   .closing-copy { width: 100%; }
   .closing h2 { margin: 24px 0 38px; font-size: clamp(52px, 12vw, 78px); }
-  .closing-art img { object-position: center bottom; }
+  .closing-art img { top: auto; bottom: 0; right: 0; width: 100%; max-height: 58%; transform: none; object-position: center bottom; -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 55%, #000 42%, transparent 100%); mask-image: radial-gradient(ellipse 75% 70% at 50% 55%, #000 42%, transparent 100%); }
   .closing-art::after { background: linear-gradient(180deg, #343e30f5 0%, #3d4939e8 35%, #3d49398a 62%, #3d49391a 100%); }
 }
