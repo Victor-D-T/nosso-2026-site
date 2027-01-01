@@ -1,0 +1,8 @@
+/* Edite apenas os textos e caminhos abaixo para personalizar o álbum.
+   Imagens e áudios começam vazios de propósito: use somente arquivos próprios ou autorizados. */
+window.ALBUM_PAGES = [
+  { chapter: 'O COMEÇO', date: 'RETROSPECTIVA / 2026', title: 'Tudo o que<br>nos trouxe <em>até aqui.</em>', text: 'Algumas histórias merecem ser guardadas com calma. Este é um espaço para reunir as nossas lembranças de 2026, do nosso jeito.', note: 'para lembrar dos detalhes', photo: '', photoAlt: '', caption: 'Uma memória de 2026', audio: '', audioTitle: '' },
+  { chapter: 'PEQUENOS INSTANTES', date: 'CAPÍTULO / 2026', title: 'A beleza mora<br>nos <em>detalhes.</em>', text: 'Os dias comuns também fazem história. Aqui cabem as fotos, as palavras e os momentos que vocês escolherem lembrar.', note: 'o cotidiano também é especial', photo: '', photoAlt: '', caption: 'Um instante para guardar', audio: '', audioTitle: '' },
+  { chapter: 'O QUE SONHAMOS', date: 'PRÓXIMO CAPÍTULO / 2027', title: 'Há tanto<br><em>pela frente.</em>', text: 'Entre planos e expectativas, vamos abrindo espaço para os próximos capítulos. Esta página espera pelas memórias que ainda virão.', note: 'com o coração no futuro', photo: '', photoAlt: '', caption: 'Um sonho em construção', audio: '', audioTitle: '' },
+  { chapter: 'O NOSSO SIM', date: 'OUTUBRO / 2027', title: 'Um sim para<br>o <em>sempre.</em>', text: 'Em outubro de 2027, um novo capítulo começa. Que esta página receba, no tempo certo, os detalhes desse dia tão esperado.', note: 'outubro de 2027', photo: '', photoAlt: '', caption: 'À espera do grande dia', audio: '', audioTitle: '' }
+];
