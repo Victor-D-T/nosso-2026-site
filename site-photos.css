@@ -1,19 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap');
 
 /* Tipografia editorial simples, com frases visualmente uniformes. */
 :root { --serif: 'Newsreader', Georgia, serif; --sans: 'DM Sans', sans-serif; --paper: #f7f4ed; --ink: #343831; --muted: #74796f; --olive: #526052; --red: #8a7663; --line: #d6d2c7; }
 body { background: #e9e5dc; }
 .intro-aside { display: grid; place-items: center; min-height: 310px; }
 .intro-aside p { display: none; }
-.intro-aside .stamp { position: relative; display: grid; place-items: center; width: clamp(207px, 24vw, 300px); height: auto; aspect-ratio: 207 / 227; overflow: hidden; border: 0; border-radius: 2px; background: transparent; }
+.intro-aside .stamp { position: relative; display: grid; place-items: center; width: clamp(240px, 28vw, 360px); height: auto; aspect-ratio: 1; overflow: hidden; border: 0; background: transparent; }
 .intro-aside .stamp::before { content: none; }
-.monogram-art { position: relative; z-index: 1; display: block; width: 100%; height: 100%; overflow: visible; }
-.monogram-letter { font-family: 'Bodoni Moda', 'Times New Roman', serif; font-size: 150px; font-weight: 400; fill: url(#monogram-olive); }
-.monogram-e { font-size: 122px; }
-.monogram-v { font-size: 158px; }
-.monogram-thread { fill: none; stroke: url(#monogram-olive); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.monogram-thread-back { opacity: .72; }
-.monogram-thread-front { opacity: .88; }
+.monogram-art { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: contain; }
 .page-copy:empty, .hand-note:empty { display: none; }
 .hand-note, .photo-caption { display: none !important; }
 
@@ -31,7 +25,7 @@ body { background: #e9e5dc; }
   font-weight: inherit;
   color: inherit;
 }
-.brand span, .intro-bottom i, .stamp strong span {
+.brand span, .intro-bottom i {
   font-family: inherit;
   font-style: normal;
   font-size: inherit;
