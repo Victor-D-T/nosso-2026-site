@@ -1,0 +1,67 @@
+/* Layout móvel: composição vertical, páginas legíveis e alvos confortáveis ao toque. */
+@media (max-width: 760px) {
+  html, body { overflow-x: hidden; }
+  .site-shell { width: 100%; }
+  .masthead { height: auto; min-height: 62px; padding: 12px 6%; gap: 12px; }
+  .brand { flex: 0 0 auto; font-size: 23px; }
+  .masthead-center { max-width: 72%; font-size: 7px; letter-spacing: .1em; line-height: 1.45; text-align: right; }
+  .intro { min-height: 0; padding: 23px 6% 0; }
+  .intro-meta { gap: 10px; font-size: 7px; letter-spacing: .09em; }
+  .intro-layout { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 34px 0 20px; }
+  .intro-layout > div:first-child { min-width: 0; }
+  .intro .eyebrow { font-size: 8px; letter-spacing: .16em; }
+  .intro h1 { margin: 18px 0; font-size: clamp(42px, 11.1vw, 48px); line-height: 1.06; letter-spacing: -.045em; }
+  .intro-aside { display: grid; justify-self: center; place-items: center; width: 100%; min-height: 0; margin: 8px 0 0; transform: none; text-align: center; }
+  .intro-aside .stamp { width: min(76vw, 290px); height: auto; aspect-ratio: 1; }
+  .intro-bottom { justify-content: flex-start; padding: 16px 0 20px; }
+  .album-section { padding: 48px 5% 56px; }
+  .section-heading { display: block; margin-bottom: 28px; }
+  .section-heading .eyebrow { font-size: 8px; }
+  .section-heading h2 { margin-top: 12px; font-size: clamp(38px, 10vw, 50px); line-height: 1.08; }
+  .section-heading > p { margin: 14px 0 0; font-size: 14px; }
+  .album-topline { gap: 8px; padding: 12px 0; font-size: 7px; letter-spacing: .1em; }
+  .book { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .book-spine { display: none; }
+  .page { min-width: 0; padding: 28px 8%; }
+  .page-left { min-height: 0; padding-bottom: 34px; }
+  .page-date { margin-top: 24px; }
+  .page-title { font-size: clamp(34px, 9vw, 44px); line-height: 1.15; }
+  .page-copy { font-size: 15px; }
+  .page-right { min-height: 0; padding: 42px 8% 38px; }
+  .photo-gallery { width: min(100%, 380px); margin-inline: auto; }
+  .photo-gallery:not(.photo-gallery-group) .photo-frame { height: clamp(290px, 100vw, 390px); }
+  .photo-gallery-group { gap: 12px; }
+  .photo-gallery-group .polaroid { padding: 6px 6px 8px; }
+  .photo-gallery-group .photo-frame { height: auto; aspect-ratio: 3 / 4; }
+  .tape { top: 18px; }
+  .right-foot { bottom: 10px; }
+  .album-controls { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "count buttons" "hint hint"; align-items: center; gap: 14px; padding-top: 18px; }
+  .page-count { grid-area: count; }
+  .control-hint { display: block; grid-area: hint; margin: 0; font-size: 7px; text-align: center; }
+  .page-buttons { display: flex; grid-area: buttons; gap: 8px; }
+  .page-buttons button { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+  .closing { min-height: 560px; padding: 40px 7% 24px; align-items: flex-start; }
+  .closing-copy { width: 100%; }
+  .closing h2 { margin: 18px 0 28px; font-size: clamp(42px, 10vw, 56px); line-height: 1.08; }
+  .closing-bottom { gap: 12px; flex-wrap: wrap; }
+  .closing-art img { top: auto; right: 0; bottom: 0; width: 100%; height: min(65vw, 320px); max-height: none; transform: none; object-fit: cover; object-position: center 54%; }
+  .closing-art::after { background: radial-gradient(ellipse 120% 74% at 50% 0%, #f7f4ed 0%, #f7f4edeb 33%, #f7f4ed55 67%, transparent 100%); }
+  footer { align-items: flex-start; flex-direction: column; gap: 12px; padding: 18px 7%; font-size: 8px; }
+}
+
+@media (max-width: 390px) {
+  .masthead { padding-inline: 5%; }
+  .masthead-center { font-size: 6px; letter-spacing: .08em; }
+  .intro-meta { font-size: 6px; }
+  .intro h1 { font-size: 42px; }
+  .page { padding-inline: 6%; }
+  .page-right { padding-inline: 6%; }
+  .album-controls { gap: 10px; }
+  .page-buttons button { width: 42px; height: 42px; min-width: 42px; min-height: 42px; }
+}
+
+@media (min-width: 761px) and (max-width: 960px) {
+  .book { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .book-spine { display: none; }
+  .page-left, .page-right { min-height: 420px; }
+}
